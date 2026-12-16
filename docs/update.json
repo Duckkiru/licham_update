@@ -1,0 +1,24 @@
+{
+  "releases": [
+    {
+      "tagName": "v1.0.1-beta",
+      "channel": "beta",
+      "title": "Lịch Âm v1.0.1 Beta",
+      "publishedAt": "2026-12-16",
+      "isPrerelease": true,
+      "apkDownloadUrl": "https://github.com/Duckkiru/licham_update/releases/download/v1.0.1-beta/LichAm-v1.0.1-beta.apk",
+      "releasePageUrl": "https://github.com/Duckkiru/licham_update/releases/tag/v1.0.1-beta",
+      "changelog": "• Tinh gọn mục Chi tiết ngày cho gọn gàng, dễ đọc hơn.\n• Bỏ phần đếm ngược Tết thừa trong Chi tiết ngày.\n• Cải thiện độ mượt và trải nghiệm kiểm tra bản mới."
+    },
+    {
+      "tagName": "v1.0.0-beta",
+      "channel": "beta",
+      "title": "Lịch Âm v1.0.0 Beta",
+      "publishedAt": "2026-12-16",
+      "isPrerelease": true,
+      "apkDownloadUrl": "https://github.com/Duckkiru/licham_update/releases/download/v1.0.0-beta/LichAm-v1.0.0-beta.apk",
+      "releasePageUrl": "https://github.com/Duckkiru/licham_update/releases/tag/v1.0.0-beta",
+      "changelog": "• Ra mắt bản thử nghiệm đầu tiên của Lịch Âm Việt Nam.\n• Xem song song lịch Âm – Dương, ngày lễ, Mùng 1, Rằm và 24 Tiết khí.\n• Hai phong cách giao diện Mặc định và Hiện đại mượt mà.\n• Hỗ trợ tạo sự kiện, việc cần làm, nhắc lịch và đồng bộ Google an toàn."
+    }
+  ]
+}

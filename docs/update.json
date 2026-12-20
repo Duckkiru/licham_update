@@ -9,7 +9,7 @@
       "apkDownloadUrl": "https://github.com/Duckkiru/licham_update/releases/download/v1.1.0-beta/LichAm-v1.1.0-beta.apk",
       "apkSha256": "44db4fb404be13856311cacebdad39cf055ebbc3e15797fc92c25f3774649ec1",
       "releasePageUrl": "https://github.com/Duckkiru/licham_update/releases/tag/v1.1.0-beta",
-      "changelog": "• Ra mắt Tab Thời tiết mới: dự báo theo giờ, 7 ngày, bình minh/hoàng hôn và đủ 34 tỉnh/thành phố.\n• Bổ sung thông báo thời tiết định kỳ linh hoạt, cảnh báo mưa dông và tối ưu chạy nền cho lịch, sự kiện, việc cần làm.\n• Nâng cấp Widget màn hình chính kèm thời tiết trực tiếp và tùy chọn 3 mức độ mượt hiệu ứng 120Hz.\n• Gia cố bảo mật mã hóa dữ liệu cục bộ, đồng bộ Google và kiểm tra chữ ký khi cập nhật trong ứng dụng."
+      "changelog": "• Ra mắt Tab Thời tiết mới: dự báo theo giờ, 7 ngày, bình minh/hoàng hôn và đủ 34 tỉnh/thành phố.\n• Bổ sung thông báo thời tiết định kỳ linh hoạt, cảnh báo mưa dông và tối ưu chạy nền cho lịch, sự kiện, việc cần làm.\n• Nâng cấp Widget màn hình chính kèm thời tiết trực tiếp và tùy chọn 3 mức độ mượt hiệu ứng.\n• Cập nhật bảo mật."
     },
     {
       "tagName": "v1.0.1-beta",

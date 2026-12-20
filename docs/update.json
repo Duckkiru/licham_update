@@ -1,6 +1,18 @@
 {
   "releases": [
     {
+      "tagName": "v1.1.2-beta",
+      "channel": "beta",
+      "title": "Lịch Âm v1.1.2 Beta (261220b01)",
+      "buildCode": "261220b01",
+      "publishedAt": "2026-12-20",
+      "isPrerelease": true,
+      "apkDownloadUrl": "https://github.com/Duckkiru/licham_update/releases/download/v1.1.2-beta/LichAm-v1.1.2-beta.apk",
+      "apkSha256": "5cb2d3b381ac24707746b0003081d6574506e2a045d55a64d4df4abbd2562033",
+      "releasePageUrl": "https://github.com/Duckkiru/licham_update/releases/tag/v1.1.2-beta",
+      "changelog": "• Tự nhận biết chuyển động bằng cảm biến trên máy để cập nhật đúng phường/xã khi di chuyển (từ 500 m trở lên), siêu tiết kiệm pin.\n• Nâng cấp cảnh báo mưa dông sát giờ theo mốc từng 15 phút trong 90 phút tới.\n• Tối ưu chạy nền, tự dọn bộ nhớ đệm sau khi cập nhật và thêm lối tắt mở trang giới thiệu ứng dụng."
+    },
+    {
       "tagName": "v1.1.0-beta",
       "channel": "beta",
       "title": "Lịch Âm v1.1.0 Beta (261220b03)",

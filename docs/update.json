@@ -25,6 +25,18 @@
       "changelog": "• Tự nhận biết chuyển động bằng cảm biến trên máy để cập nhật đúng phường/xã khi di chuyển (từ 500 m trở lên), siêu tiết kiệm pin.\n• Nâng cấp cảnh báo mưa dông sát giờ theo mốc từng 15 phút trong 90 phút tới.\n• Tối ưu chạy nền, tự dọn bộ nhớ đệm sau khi cập nhật và thêm lối tắt mở trang giới thiệu ứng dụng."
     },
     {
+      "tagName": "v1.0.0",
+      "channel": "stable",
+      "title": "Lịch Âm v1.0.0 (261221r01)",
+      "buildCode": "261221r01",
+      "publishedAt": "2026-12-20",
+      "isPrerelease": false,
+      "apkDownloadUrl": "https://github.com/Duckkiru/licham_update/releases/download/v1.0.0/LichAm-v1.0.0.apk",
+      "apkSha256": "23a07dfcdf977d93814b4e30b17d359e44f9bfb480a627e9fd07f20d9cce1a29",
+      "releasePageUrl": "https://github.com/Duckkiru/licham_update/releases/tag/v1.0.0",
+      "changelog": "• Ra mắt phiên bản chính thức Lịch Âm Việt Nam: xem song song lịch Âm – Dương, Can Chi, 24 Tiết khí, ngày lễ, Mùng 1 và Rằm.\n• Tích hợp dự báo thời tiết theo giờ, 7 ngày, chất lượng không khí, bình minh/hoàng hôn, mặt trăng và đủ 34 tỉnh/thành phố.\n• Hỗ trợ tạo sự kiện, việc cần làm, nhắc lịch & bản tin thời tiết thông minh, Widget màn hình chính và đồng bộ tài khoản Google bảo mật.\n• Hai giao diện Mặc định & Hiện đại tối giản, chuyển động mượt mà và tự động cập nhật trực tiếp trong ứng dụng."
+    },
+    {
       "tagName": "v1.1.0-beta",
       "channel": "beta",
       "title": "Lịch Âm v1.1.0 Beta (261220b03)",

@@ -3,12 +3,12 @@
     {
       "tagName": "v1.1.0-beta",
       "channel": "beta",
-      "title": "Lịch Âm v1.1.0 Beta (261220b02)",
-      "buildCode": "261220b02",
+      "title": "Lịch Âm v1.1.0 Beta (261220b03)",
+      "buildCode": "261220b03",
       "publishedAt": "2026-12-20",
       "isPrerelease": true,
       "apkDownloadUrl": "https://github.com/Duckkiru/licham_update/releases/download/v1.1.0-beta/LichAm-v1.1.0-beta.apk",
-      "apkSha256": "1707b35ed71f8f6363fcb4063d72347d8d94f8799d77de707b6e87753dcae649",
+      "apkSha256": "022f4d0f5cdd7361469d426908eeb66e4853c0948625efcd4c19dfee67191d73",
       "releasePageUrl": "https://github.com/Duckkiru/licham_update/releases/tag/v1.1.0-beta",
       "changelog": "• Ra mắt Tab Thời tiết mới: dự báo theo giờ, 7 ngày, bình minh/hoàng hôn và đủ 34 tỉnh/thành phố.\n• Bổ sung thông báo thời tiết định kỳ linh hoạt, cảnh báo mưa dông và tối ưu chạy nền cho lịch, sự kiện, việc cần làm.\n• Nâng cấp Widget màn hình chính kèm thời tiết trực tiếp và tùy chọn 3 mức độ mượt hiệu ứng.\n• Cập nhật bảo mật."
     },

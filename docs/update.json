@@ -3,11 +3,12 @@
     {
       "tagName": "v1.1.0-beta",
       "channel": "beta",
-      "title": "Lịch Âm v1.1.0 Beta",
+      "title": "Lịch Âm v1.1.0 Beta (261220b02)",
+      "buildCode": "261220b02",
       "publishedAt": "2026-12-20",
       "isPrerelease": true,
       "apkDownloadUrl": "https://github.com/Duckkiru/licham_update/releases/download/v1.1.0-beta/LichAm-v1.1.0-beta.apk",
-      "apkSha256": "44db4fb404be13856311cacebdad39cf055ebbc3e15797fc92c25f3774649ec1",
+      "apkSha256": "1707b35ed71f8f6363fcb4063d72347d8d94f8799d77de707b6e87753dcae649",
       "releasePageUrl": "https://github.com/Duckkiru/licham_update/releases/tag/v1.1.0-beta",
       "changelog": "• Ra mắt Tab Thời tiết mới: dự báo theo giờ, 7 ngày, bình minh/hoàng hôn và đủ 34 tỉnh/thành phố.\n• Bổ sung thông báo thời tiết định kỳ linh hoạt, cảnh báo mưa dông và tối ưu chạy nền cho lịch, sự kiện, việc cần làm.\n• Nâng cấp Widget màn hình chính kèm thời tiết trực tiếp và tùy chọn 3 mức độ mượt hiệu ứng.\n• Cập nhật bảo mật."
     },
@@ -18,6 +19,7 @@
       "publishedAt": "2026-12-16",
       "isPrerelease": true,
       "apkDownloadUrl": "https://github.com/Duckkiru/licham_update/releases/download/v1.0.1-beta/LichAm-v1.0.1-beta.apk",
+      "apkSha256": "89e33772a4c7f7b74cfabb6c46b82cd546ad348a3811dd162e7f977b405dcc66",
       "releasePageUrl": "https://github.com/Duckkiru/licham_update/releases/tag/v1.0.1-beta",
       "changelog": "• Tinh gọn mục Chi tiết ngày cho gọn gàng, dễ đọc hơn.\n• Bỏ phần đếm ngược Tết thừa trong Chi tiết ngày.\n• Cải thiện độ mượt và trải nghiệm kiểm tra bản mới."
     },
@@ -28,6 +30,7 @@
       "publishedAt": "2026-12-16",
       "isPrerelease": true,
       "apkDownloadUrl": "https://github.com/Duckkiru/licham_update/releases/download/v1.0.0-beta/LichAm-v1.0.0-beta.apk",
+      "apkSha256": "d5bbd4503f2fc2a567be4d7618307d5e8e171d868df9564921abd1b628c2fec6",
       "releasePageUrl": "https://github.com/Duckkiru/licham_update/releases/tag/v1.0.0-beta",
       "changelog": "• Ra mắt bản thử nghiệm đầu tiên của Lịch Âm Việt Nam.\n• Xem song song lịch Âm – Dương, ngày lễ, Mùng 1, Rằm và 24 Tiết khí.\n• Hai phong cách giao diện Mặc định và Hiện đại mượt mà.\n• Hỗ trợ tạo sự kiện, việc cần làm, nhắc lịch và đồng bộ Google an toàn."
     }

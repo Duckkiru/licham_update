@@ -27,12 +27,12 @@
     {
       "tagName": "v1.0.0",
       "channel": "stable",
-      "title": "Lịch Âm v1.0.0 (261221r07)",
-      "buildCode": "261221r07",
+      "title": "Lịch Âm v1.0.0 (261221r08)",
+      "buildCode": "261221r08",
       "publishedAt": "2026-12-20",
       "isPrerelease": false,
       "apkDownloadUrl": "https://github.com/Duckkiru/licham_update/releases/download/v1.0.0/LichAm-v1.0.0.apk",
-      "apkSha256": "bcbca46d39d86649c10de26ef3e069644ecdd4d4e8cf88641e8bca84606ce6ce",
+      "apkSha256": "5b77d687a48e98525acbcb94b1cae791eb0848660fba7976b08de156a2ddba5e",
       "releasePageUrl": "https://github.com/Duckkiru/licham_update/releases/tag/v1.0.0",
       "changelog": "• Ra mắt phiên bản chính thức Lịch Âm Việt Nam: xem song song lịch Âm – Dương, Can Chi, 24 Tiết khí, ngày lễ, Mùng 1 và Rằm.\n• Tích hợp dự báo thời tiết theo giờ, 7 ngày, chất lượng không khí, bình minh/hoàng hôn, mặt trăng và đủ 34 tỉnh/thành phố.\n• Hỗ trợ tạo sự kiện, việc cần làm, nhắc lịch & bản tin thời tiết thông minh, Widget màn hình chính và đồng bộ tài khoản Google bảo mật.\n• Hai giao diện Mặc định & Hiện đại tối giản, chuyển động mượt mà và tự động cập nhật trực tiếp trong ứng dụng."
     },

@@ -1,6 +1,18 @@
 {
   "releases": [
     {
+      "tagName": "v1.0.1",
+      "channel": "stable",
+      "title": "Lịch Âm v1.0.1 (261221r01)",
+      "buildCode": "261221r01",
+      "publishedAt": "2026-12-21",
+      "isPrerelease": false,
+      "apkDownloadUrl": "https://github.com/Duckkiru/licham_update/releases/download/v1.0.1/LichAm-v1.0.1.apk",
+      "apkSha256": "c42ebebc661b8e0c5d6761f3e37e0675d63ec3b7f9a8063e9b41ba1ab0cbda78",
+      "releasePageUrl": "https://github.com/Duckkiru/licham_update/releases/tag/v1.0.1",
+      "changelog": "• Bổ sung trọn bộ 8 Widget màn hình chính (Lịch, Thời tiết & Kết hợp), tự đổi Sáng/Tối.\n• Đồng bộ biểu tượng ứng dụng & thông báo mới, sửa đếm ngược trăng lặn qua đêm.\n• Siết chặt kiểm tra quyền Thông báo, Vị trí nền và Pin ngầm ngay từ lần đầu mở ứng dụng."
+    },
+    {
       "tagName": "v1.1.3-beta",
       "channel": "beta",
       "title": "Lịch Âm v1.1.3 Beta (261220b04)",

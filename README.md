@@ -12,10 +12,11 @@ Kênh phát hành chính thức các bản cài đặt `.apk` và tiếp nhận 
 - **Lịch Âm – Dương chuẩn Việt Nam:** Tính theo thuật toán Thiên văn Hồ Ngọc Đức (múi giờ UTC+7), đầy đủ Can Chi, 24 Tiết khí, Mùng 1, Rằm, ngày lễ Việt Nam cùng họa tiết lễ truyền thống và ca dao/tục ngữ hằng ngày.
 - **2 phong cách giao diện:**
   - *Mặc định*: Tờ lịch xé Việt Nam tối giản, chữ to dễ đọc cho người lớn tuổi.
-  - *Hiện đại*: Sáng / Tối linh hoạt, điều hướng mượt mà 120Hz.
+  - *Hiện đại*: Sáng / Tối linh hoạt, chuyển động mượt mà.
+- **Dự báo Thời tiết tích hợp:** Theo giờ, 7 ngày, chất lượng không khí, bình minh/hoàng hôn, mặt trăng và cảnh báo mưa dông cho đủ 34 tỉnh/thành phố Việt Nam.
 - **Sự kiện & Việc cần làm:** Hỗ trợ lặp theo ngày Âm/Dương, đếm ngược kỳ nghỉ cả năm, nhắc lịch thông minh và thông báo im lặng.
-- **Đồng bộ bảo mật với Google:** Đồng bộ 2 chiều Sự kiện (Google Calendar), Việc cần làm (Google Tasks) và sao lưu cài đặt mã hóa AES-256 (Google Drive).
-- **Widget màn hình chính:** Cỡ nhỏ (`2×2`) và cỡ ngang (`4×2`).
+- **Đồng bộ bảo mật với Google:** Đồng bộ 2 chiều Sự kiện (Google Calendar), Việc cần làm (Google Tasks) và sao lưu cài đặt bảo mật trên Google Drive.
+- **8 Widget màn hình chính:** Lịch riêng, Thời tiết riêng và Kết hợp (cỡ `2×1`, `2×2`, `4×2`), tự động đổi nền Sáng/Tối theo máy.
 
 ## Hướng dẫn cài đặt `.apk` trên Android
 
